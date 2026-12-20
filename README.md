@@ -35,9 +35,6 @@ AWS account: 113903681932.
 
 Verify the AWS identity before deployment:
 
-
-aws sts get-caller-identity
-aws configure get region
 Rehearsal on the AWS Emulator
 The emulator rehearsal uses a separate local Terraform state and emulator-specific provider endpoints. It must not use or modify the production S3 backend.
 
