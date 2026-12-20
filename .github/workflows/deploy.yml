@@ -136,7 +136,7 @@ jobs:
         run: |
           set -euo pipefail
           for attempt in {1..30}; do
-            ALB=$(kubectl get ingress boutique-ingress \
+            ALB=$(kubectl get ingress onlineboutique \
               -n online-boutique \
               -o jsonpath='{.status.loadBalancer.ingress[0].hostname}')
             if [ -n "$ALB" ]; then
