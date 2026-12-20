@@ -1,4 +1,4 @@
-﻿name: Deploy Online Boutique
+name: Deploy Online Boutique
 
 on:
   push:
@@ -32,7 +32,7 @@ jobs:
             context: ./src/adservice
             dockerfile: ./src/adservice/Dockerfile
           - service: cartservice
-            context: ./src/cartservice
+            context: ./src/cartservice/src
             dockerfile: ./src/cartservice/src/Dockerfile
           - service: checkoutservice
             context: ./src/checkoutservice
@@ -162,3 +162,4 @@ jobs:
 
           echo "ALB health check failed. Last HTTP status: ${STATUS:-none}"
           exit 1
+
