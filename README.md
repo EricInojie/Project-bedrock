@@ -74,4 +74,3 @@ GitHub Actions provides the CI/CD workflows.
 1. Delete the Kubernetes ingress and wait for the Application Load Balancer to be removed.
 2. Uninstall the monitoring, Online Boutique, and AWS Load Balancer Controller Helm releases.
 3. Run `terraform destroy` from the production Terraform configuration after ensuring the emulator override is not active.
-4. After grading is published, remove any remaining grader access keys and empty and delete the Terraform state bucket as required.
