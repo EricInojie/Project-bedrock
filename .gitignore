@@ -1,0 +1,44 @@
+# Terraform working files
+**/.terraform/*
+*.tfstate
+*.tfstate.*
+*.tfplan
+crash.log
+crash.*.log
+
+# Local emulator configuration and state
+terraform/emulator_override.tf
+terraform/emulator.tfstate*
+terraform/.terraform-emulator/
+
+# Local AWS Emulator package
+aws-emulator-x86_64.rpm
+
+# Local secrets and environment files
+.env
+.env.*
+!.env.example
+
+# Terraform local/recovery files
+terraform/*.tfplan
+terraform/*.tfstate*
+terraform/*.tfvars
+terraform/*.tfvars.json
+terraform/backend.tf.s3-backup
+terraform/backend.s3.disabled
+terraform/bedrock-recovery.tfplan
+terraform/bedrock.tfplan
+terraform/errored.tfstate
+terraform/lock-inspection.json
+terraform/remote-state-inspection.json
+terraform/iam_policy.json
+
+# Local credentials and generated files
+*.pem
+*.key
+.aws/
+
+# Local Helm chart archives
+terraform/*.tgz
+
+evidence/emulator_override.tf

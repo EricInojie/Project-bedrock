@@ -1,0 +1,18 @@
+﻿images:
+  repository: 113903681932.dkr.ecr.us-east-1.amazonaws.com/project-bedrock
+  tag: ""
+
+cartDatabase:
+  type: redis
+  connectionString: ""
+  inClusterRedis:
+    create: false
+    name: redis-cart
+    publicRepository: true
+  externalRedisTlsOrigination:
+    enable: false
+    name: exernal-redis-tls-origination
+    endpointAddress: ""
+    endpointPort: ""
+    certificate: ""
+
