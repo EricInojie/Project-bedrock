@@ -59,7 +59,7 @@ data "aws_iam_policy_document" "github_actions_assume_role" {
     condition {
       test     = "StringLike"
       variable = "token.actions.githubusercontent.com:sub"
-      values   = ["repo:EricInojie/project-bedrock:*"]
+      values   = ["repo:EricInojie@279529764/Project-bedrock@1503847697:*"]
     }
   }
 }
